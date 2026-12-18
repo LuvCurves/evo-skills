@@ -1,0 +1,8 @@
+# macOS & Office lock files
+.DS_Store
+~$*
+*.tmp
+
+# Python / tool caches
+__pycache__/
+*.py[cod]

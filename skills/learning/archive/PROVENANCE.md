@@ -1,0 +1,14 @@
+# Provenance Ledger — `learning` Skill
+
+> *This ledger records when, where, and why rules entered or retired from the `learning` skill. Operational instructions live in `SKILL.md` and `references/` (Provenance Test).*
+
+| Date | Change | Origin / Evidence |
+| --- | --- | --- |
+| 2026-12-02 | Initialized 4-tier Evolution Framework architecture, 4-part Keep/Reject filter, 6-part Evolution Contract, Provenance Test, and Discovery → Execution model routing | Evolution Frameworks design specification (Stan Duffy) |
+| 2026-12-02 | Added dual-loop out-of-band Dreaming protocol (parallel subagent transcript + tool-call analysis, prevalence stats, human-gated proposals, hash concurrency, permission-matched scoping) | [*Learning While You Sleep: Beyond Memory to Dreaming*](https://youtu.be/tTcxVv8HHNw) — Lamis Mukta, Anthropic Applied AI (AI Native DevCon London 2026) |
+| 2026-12-02 | Aligned `SKILL.md` YAML frontmatter (`name`, third-person `description`) and progressive-disclosure folder conventions | Open Agent Skills specification (`agentskills.io`) |
+| 2026-12-02 | Added 3-Speed Cadence (Session Handoff → Daily/Nightly Dreaming → Weekly/Sprint Compaction) and Session-End Self-Forensics (`Mode A+`) | Owner review & live session-transcript harvest workflow |
+| 2026-12-09 | Tightened Step 1/6 concurrency checks (`SHA-256` or `HEAD` + clean `git status` excluding `observations/`), added Mandatory Redaction guardrail, multi-harness Phase 0 paths (Claude Code, OpenCode, Antigravity), `dreamer` agents, and Claude Code / OpenCode / Antigravity redaction hooks with tests | Code review & live harness verification |
+| 2026-12-09 | Added positive verification / freshness stamping (`Verify` backfill), same-day `observations/` short-circuit reads, cross-agent systemic pattern detection, Tier 2 self-organization principle, and objective-separation / amortized-index framing | [*Memory and dreaming for self-learning agents*](https://youtu.be/RtywqDFBYnQ) — Mahesh, Anthropic Platform Team (Code w/ Claude 2026) |
+| 2026-12-09 | Added Tier 3 `scripts/` graduation ("Code Over AI"), deterministic code fan-out (`≥ 10` sessions) + Tier 1 skeptic check ("Mt. Moon ledge"), 7-point Model-Upgrade Pruning + Composable Skills guidance in `Mode C` | [*What Anthropic's Engineers Do That You Don't*](https://youtu.be/Gzwe5lgFwMw) (AI Code Summit / Roundtable) & [*Claude Dreams to fix its own memory*](https://youtu.be/rsXUdQXCFK0) |
+| 2026-12-14 | Added OpenCode SQLite (`opencode.db`) transcript path and mandatory Step 6.4 commit-before-clearing guardrail in `dreaming-protocol.md` + `dreamer` agents, empirical downshift/frontier model-routing boundaries in `editorial-filter-and-steering.md` §5, and CI command dry-run + private-include permission checks in `test-author-template` | Live multi-model Dreaming & CI verification forensics |
