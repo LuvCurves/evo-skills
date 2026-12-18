@@ -6,3 +6,8 @@
 # Python / tool caches
 __pycache__/
 *.py[cod]
+
+# Generated video build & output binaries
+video/build/
+video/dist/
+

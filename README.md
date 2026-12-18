@@ -1,8 +1,8 @@
 # EvoSkills — *Skills That Learn While You Sleep*
 
-An open, plain-Markdown + Git starter kit for **EvoSkills** — uniting **4-tier Evolution Frameworks** with **out-of-band Dreaming** so coding agents (**Claude Code**, **OpenCode**, **Antigravity**, and other [Agent Skills](https://agentskills.io)-compatible tools) compound verified team memory across sessions instead of starting from scratch in every chat.
+An open, plain-Markdown + Git starter kit for **EvoSkills** — uniting **4-tier Evolution Frameworks** with **out-of-band Dreaming** so coding agents (**Claude Code**, **Codex**, **Augment Code**, **OpenCode**, **Antigravity**, and other [Agent Skills](https://agentskills.io)-compatible tools) compound verified team memory across sessions instead of starting from scratch in every chat.
 
-> **New to EvoSkills?** Read the architecture overview in [`docs/OVERVIEW.md`](./docs/OVERVIEW.md) or browse the 15-slide presentation deck in [`docs/EvoSkills_Overview.pptx`](./docs/EvoSkills_Overview.pptx).
+> **New to EvoSkills?** Watch the [9-minute architecture & hands-on walkthrough on YouTube](https://youtu.be/a0NyAX8xT9M), read [`docs/OVERVIEW.md`](./docs/OVERVIEW.md), or browse the 15-slide presentation deck in [`docs/EvoSkills_Overview.pptx`](./docs/EvoSkills_Overview.pptx).
 
 ---
 

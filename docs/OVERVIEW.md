@@ -1,6 +1,8 @@
 # EvoSkills Architecture & Design Overview
 
 > *Treat your context window like RAM, not a hard drive — keep startup lean, hand off deliberately past `~75%`, and evolve verified team memory out-of-band.*
+>
+> **Video Walkthrough:** [Build AI Coding Skills That Learn While You Sleep (YouTube, 9 min)](https://youtu.be/a0NyAX8xT9M)
 
 ---
 
